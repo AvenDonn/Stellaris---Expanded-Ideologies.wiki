@@ -1,0 +1,325 @@
+# Stellaris - Expanded Ideologies
+
+
+This mod expands the flavor of Stellaris governments by adding new government flavors and personalities to match.
+The personalities don't demand the exact government type to be selected, but similar circumstances are required for both, so they should tend to appear together.
+
+Each government type also has unique diplomatic responses, and shares the generic diplomatic responses.
+
+Personalities don't depend on authority, only on election type. Mods adding or changing authorities should still work correctly.
+
+
+## Governments added:
+
+### Anarcho Capitalism
+	Authority:			Democratic
+	Required Ethics:	Egalitarian, Materialist, Pacificst/Fanatic Pacifist
+	Required Civics:	Beacon of Liberty
+	Forbidden Ethics: 	Fanatic Egalitarian, Fanatic Materialist
+	Forbidden Civics: 	Police State, Cutthroat Politics, Mining Guids, Shadow Council	
+	
+This government is a loose collection of voluntary contractual obligations with everything being held in private ownership.
+
+
+### Corporatism
+	Authority:			Oligarchic
+	Required Ethics:	Authoritarian/Fanatic Authoriation, Materialist/Fanatic Materialist,
+	Required Civics:	Mining Guilds
+	Forbidden Ethics: 	None
+	Forbidden Civics: 	Beacon of Liberty, Slaver Guilds, Aristocratic Elite, Corporate Dominion, Citizen Service
+	
+This government has strong corporate lobbies dictating the laws and decisions of the government, effectively making it a corporate oligarchy.
+
+
+### Social Democracy
+	Authority:			Democratic
+	Required Ethics:	Pacifist/Fanatic Pacifist, Fanatic Egalitarian
+	Required Civics:	Beacon of Liberty, Idealistic Foundation
+	Forbidden Ethics: 	Spiritualist/Fanatic Spiritualist, Egalitarian, Authoritarian/Fanatic Authoritarian
+	Forbidden Civics: 	Meritocracy, Technocracy
+	
+This government is an extensive welfare state with equal access to neccesities paid for by taxation.
+
+
+### Communist Dictatorship
+	Authority:			Oligarchic
+	Required Ethics:	Authoritarian/Fanatic Authoriation, Materialist/Fanatic Materialist, 
+	Required Civics:	Police State
+	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
+	
+This government is a totalitarian communist regime, with one ruling party, extensive state survailance, and central planning of the economy.
+
+
+### Nationalistic Expansionists
+	Authority:			Oligarchic
+	Required Ethics:	Authoritarian/Fanatic Authoriation, Materialist/Fanatic Materialist, 
+	Required Civics:	Police State
+	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
+	
+This government is a totalitarian facist regime, with one ruling party, extensive nationalistic zeal, and institionalized xenophobia.	
+
+
+### Fascist Dictatorship
+	Authority:			Dictatorial
+	Required Ethics:	Authoritarian/Fanatic Authoriation, Materialist/Fanatic Materialist, 
+	Required Civics:	Police State
+	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
+	
+This government is a totalitarian fascist dictatorship, focused on its millitary strength and societal order.
+
+## Personalities added:
+
+
+### Peaceful Libertarians
+	Elections: 						Democratic
+	Required Ethics:				Pacifist/Fanatic Pacifist, Egalitarian
+	Required Civics:				Beacon of Liberty
+	Forbidden Ethics:				Militarist/Fanatic Militarist, Xenophobe/Fanatic Xenophobe, Fanatic Egalitarian, Fanatic Materialist
+	Forbidden Civics:				Police State, Cutthroat Politics, Mining Guilds, Shadow Council
+	
+	Behavior:
+		Aggressiveness:				0.5
+		Trade Willingness:			1.0
+		Bravery:					0.5
+		Millitary Spending:			1
+		Colony Spending: 			2
+		Federation Acceptance:		+0
+		NAP Acceptance:				+50 (Duh!)
+		Defensive Pact Acceptance:	-20
+		Migration Pact Acceptance:	+25
+		Weapon Preference:			Explosive (Recreational McNukes)
+		Armor Ratio:				0.25
+		Shields Ratio:				0.75
+
+		Threat Modifier:			2
+		Threat Modifier (Others): 	1
+		Friction Modifier:			0.1
+	
+		Conquerer:					No
+		Subjugator:					No
+		Liberator:					Yes
+		Opportunist:				Yes
+		Slaver:						No
+		Uplifter:					Yes
+		Purger:						No
+		Infiltrator:				No
+		Dominator:					No
+		Robot Exploiter:			Yes
+		Robot Liberator:			Yes
+		Propagator:					Yes
+		Multi-Species:				Yes
+		
+Peaceful Libertarians care deeply about personal freedoms and liberty. They are anti-interventionist and do not wish to subjugate others.
+
+
+### Profiteers
+	Elections: 						Oligarchic
+	Required Ethics:				Materialist/Fanatic Materialist, Authoriation/Fanatic Authoriation
+	Required Civics:				Mining Guilds
+	Forbidden Ethics:				None
+	Forbidden Civics:				None
+	
+	Behavior:
+		Aggressiveness:				0.9
+		Trade Willingness:			1.0
+		Bravery:					0.4
+		Millitary Spending:			1
+		Colony Spending: 			1.1
+		Federation Acceptance:		-10
+		NAP Acceptance:				+10
+		Defensive Pact Acceptance:	+0
+		Migration Pact Acceptance:	+20
+		Weapon Preference:			Energy (Like the Credits)
+		Armor Ratio:				0.9 (Armor is cheap)
+		Shields Ratio:				0.1
+
+		Threat Modifier:			1
+		Threat Modifier (Others): 	0.75
+		Friction Modifier:			0.5
+	
+		Conquerer:					Yes
+		Subjugator:					Yes
+		Liberator:					Yes
+		Opportunist:				Yes
+		Slaver:						No
+		Uplifter:					Yes
+		Purger:						No
+		Infiltrator:				Yes
+		Dominator:					Yes
+		Robot Exploiter:			Yes
+		Robot Liberator:			No
+		Propagator:					No
+		Multi-Species:				Yes
+		
+Profiteers are profit oriented, and have no qualms about using violent conquest as yet another tool to expand their market share.
+
+
+### Welfare State
+	Elections: 						Democratic
+	Required Ethics:				Pacifist/Fanatic Pacifist, Fanatic Egalitarian
+	Required Civics:				Idealistic Foundation
+	Forbidden Ethics:				None
+	Forbidden Civics:				None
+	
+	Behavior:
+		Aggressiveness:				0.6
+		Trade Willingness:			1.0
+		Bravery:					0.3
+		Millitary Spending:			0.8 (Spending cuts!)
+		Colony Spending: 			1.5 (Free healthcare!)
+		Federation Acceptance:		+20
+		NAP Acceptance:				+25
+		Defensive Pact Acceptance:	+25
+		Migration Pact Acceptance:	+10
+		Weapon Preference:			Energy Kinetic
+		Armor Ratio:				0.4
+		Shields Ratio:				0.6
+
+		Threat Modifier:			0.75
+		Threat Modifier (Others): 	1
+		Friction Modifier:			0.5
+	
+		Conquerer:					No
+		Subjugator:					No
+		Liberator:					Yes
+		Opportunist:				Yes
+		Slaver:						No
+		Uplifter:					Yes
+		Purger:						No
+		Infiltrator:				No
+		Dominator:					No
+		Robot Exploiter:			Yes
+		Robot Liberator:			Yes
+		Propagator:					Yes
+		Multi-Species:				Yes
+		
+The Welfare State is concerned primarily with providing equal access to basic necessities for its people, and treating them as equally as possible. For better or for worse.
+
+
+### Revolutionary Council
+	Elections: 						Oligarchic
+	Required Ethics:				Materialist/Fanatic Materialist, Authoriation/Fanatic Authoriation
+	Required Civics:				Police State
+	Forbidden Ethics:				Pacifist/Fanatic Pacificst, Spiritualist/Fanatic Spiritualist, Egalitarian
+	Forbidden Civics:				Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
+	
+	Behavior:
+		Aggressiveness:				1.5
+		Trade Willingness:			0.8
+		Bravery:					1.25
+		Millitary Spending:			1.2
+		Colony Spending: 			0.8
+		Federation Acceptance:		-20
+		NAP Acceptance:				+10
+		Defensive Pact Acceptance:	+10
+		Migration Pact Acceptance:	-10
+		Weapon Preference:			Kinetic
+		Armor Ratio:				1 
+		Shields Ratio:				0 (Shields take valuable energy away from the worker!)
+
+		Threat Modifier:			0.75
+		Threat Modifier (Others): 	0.75
+		Friction Modifier:			2
+	
+		Conquerer:					Yes
+		Subjugator:					Yes
+		Liberator:					Yes
+		Opportunist:				Yes
+		Slaver:						Yes (Gulag!)
+		Uplifter:					Yes
+		Purger:						No
+		Infiltrator:				Yes
+		Dominator:					Yes
+		Robot Exploiter:			Yes
+		Robot Liberator:			No	(Even the means of production cannot own the means of production)
+		Propagator:					No
+		Multi-Species:				Yes
+		
+The Revolutionary Council sees to the perpetuation of the revolution. The workers must rise up against their oppressors. And if they don't want to, they will make them.
+
+
+### Worker's Senate
+	Elections: 						Oligarchic
+	Required Ethics:				Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation, 
+	Required Civics:				None
+	Forbidden Ethics:				None
+	Forbidden Civics:				None
+	
+	Behavior:
+		Aggressiveness:				2
+		Trade Willingness:			0.5
+		Bravery:					1.5
+		Millitary Spending:			1.5
+		Colony Spending: 			1
+		Federation Acceptance:		-20
+		NAP Acceptance:				+20
+		Defensive Pact Acceptance:	-20
+		Migration Pact Acceptance:	-100 (Immigrants just take up living space)
+		Weapon Preference:			Explosive
+		Armor Ratio:				0.7
+		Shields Ratio:				0.3
+
+		Threat Modifier:			1
+		Threat Modifier (Others): 	0.75
+		Friction Modifier:			2
+	
+		Conquerer:					Yes
+		Subjugator:					Yes
+		Liberator:					No
+		Opportunist:				Yes
+		Slaver:						Yes
+		Uplifter:					Yes
+		Purger:						Yes (Death camps!)
+		Infiltrator:				Yes
+		Dominator:					Yes
+		Robot Exploiter:			Yes
+		Robot Liberator:			No	
+		Propagator:					No
+		Multi-Species:				No
+		
+The Worker's Senate is in charge of protecting the living space of its people. Sometimes they try to protect land that isn't theirs... Yet.
+
+
+### Xenophobic Warmongers
+	Elections: 						Oligarchic
+	Required Ethics:				Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation, 
+	Required Civics:				None
+	Forbidden Ethics:				None
+	Forbidden Civics:				None
+	
+	Behavior:
+		Aggressiveness:				2
+		Trade Willingness:			0.5
+		Bravery:					1.75
+		Millitary Spending:			1.5
+		Colony Spending: 			1
+		Federation Acceptance:		-30
+		NAP Acceptance:				+20
+		Defensive Pact Acceptance:	-30
+		Migration Pact Acceptance:	-100 
+		Weapon Preference:			Explosive
+		Armor Ratio:				0.7
+		Shields Ratio:				0.3
+
+		Threat Modifier:			1
+		Threat Modifier (Others): 	0.75
+		Friction Modifier:			3
+	
+		Conquerer:					Yes
+		Subjugator:					Yes
+		Liberator:					No
+		Opportunist:				Yes
+		Slaver:						Yes
+		Uplifter:					Yes
+		Purger:						Yes
+		Infiltrator:				Yes
+		Dominator:					Yes
+		Robot Exploiter:			Yes
+		Robot Liberator:			No	
+		Propagator:					No
+		Multi-Species:				No
+		
+Xenophobic Warmongers care only for themselves and view others as hurdles to overcome to achieve their own greatness.
