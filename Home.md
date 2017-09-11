@@ -23,7 +23,7 @@ Personalities don't depend on authority, only on election type. Mods adding or c
 This government is a loose collection of voluntary contractual obligations with everything being held in private ownership.
 
 
-### Corporatism
+### Corporatocracy
 	Authority:		Oligarchic
 	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist,
 	Required Civics:	Mining Guilds
