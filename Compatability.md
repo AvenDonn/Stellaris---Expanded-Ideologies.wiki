@@ -1,6 +1,14 @@
 # Overview
 Expanded Ideologies doesn't override any files and will never override any files, to maintain maximum compatibility with other mods.
 
+# Saves
+## Existing Save
+Expanded Ideology is save game compatible. Reformed governments will switch over to their appropriate type. However, it is recommended to start a new game.
+## New Save
+You only need to start a new game if you really care about the minor chance an AI empire will generate with one of the modded governments and personalities, or if you've enabled another mod that warrants a new game.
+# Deactivation
+Removing Expanded Ideologies from existing saves will turn all personalities from this mod into Despicable Neutrals, and will turn all governments from this mod to blank governments. This is not recommended, but will technically still work.
+
 # DLC
 Does not require any DLC, works with all DLC. Utopia optional, but highly recommended.
 
@@ -26,6 +34,6 @@ Does not require any DLC, works with all DLC. Utopia optional, but highly recomm
 * None yet
 
 # Not Compatible
-* None yet
+* [Ethics, Civics and Traditions Rebuild](http://steamcommunity.com/sharedfiles/filedetails/?id=1100284147) - This mod overrides vanilla files and introduces brand new ethics and civics systems. These are not compatible with this mod, and will not work. Plus, practically all governments added by Expanded Ideologies are covered by this mod. However, if you have already started a game with Expanded Ideologies, and wish to also enable this mod, you must keep Expanded Ideologies active. IT is 
 
 **Please report mod incompatibilities directly on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=739945262), either by discussion or comment**
