@@ -3,7 +3,7 @@
 Expanded Ideology is save game compatible. Reformed governments will switch over to their appropriate type. However, it is recommended to start a new game.
 ## New Save
 You only need to start a new game if you really care about the minor chance an AI empire will generate with one of the modded governments and personalities, or if you've enabled another mod that warrants a new game.
-# Deactivation
+## Deactivation
 Removing Expanded Ideologies from existing saves will turn all personalities from this mod into Despicable Neutrals, and will turn all governments from this mod to blank governments. This is not recommended, but will technically still work.
 
 # DLC
