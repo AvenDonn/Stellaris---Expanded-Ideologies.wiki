@@ -9,7 +9,7 @@ Removing Expanded Ideologies from existing saves will turn all personalities fro
 # DLC
 Does not require any DLC, works with all DLC. Utopia optional, but highly recommended.
 
-#Mods
+# Mods
 Expanded Ideologies doesn't override any files and will never override any files, to maintain maximum compatibility with other mods.
 ## Mods that should be compatible
 * Any mods that add or modify other features, unrelated to governments and personalities.
