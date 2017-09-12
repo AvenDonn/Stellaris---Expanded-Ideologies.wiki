@@ -34,6 +34,6 @@ Expanded Ideologies doesn't override any files and will never override any files
 * None yet
 
 # Not Compatible
-* [Ethics, Civics and Traditions Rebuild](http://steamcommunity.com/sharedfiles/filedetails/?id=1100284147) - This mod overrides vanilla files and introduces brand new ethics and civics systems. These are not compatible with this mod, and will not work. Plus, practically all governments added by Expanded Ideologies are covered by this mod. However, if you have already started a game with Expanded Ideologies, and wish to also enable this mod, you must keep Expanded Ideologies active. IT is 
+* [Ethics, Civics and Traditions Rebuild](http://steamcommunity.com/sharedfiles/filedetails/?id=1100284147) - This mod overrides vanilla files and introduces brand new ethics and civics systems. These are not compatible with this mod, and will not work. Plus, practically all governments added by Expanded Ideologies are covered by this mod. However, if you have already started a game with both enabled, you should keep both enabled for that game.
 
 **Please report mod incompatibilities directly on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=739945262), either by discussion or comment**
