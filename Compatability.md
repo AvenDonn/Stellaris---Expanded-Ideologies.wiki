@@ -21,7 +21,7 @@ Expanded Ideologies doesn't override any files and will never override any files
 ## Mods that might only be partially compatible
 * Mods that override vanilla government, civics, personality files, etc.
 * Mods that implement personality or government specific features such as special edicts or policies - Probably won't support the personalities and governments added by Expanded Ideologies.
-* Mods that add new authorities. Governments require specific authorities. New authorities added by other mods will not trigger this mod's governments. Personalities will continue working properly, as those only depend on Election Type (For reference: _Democracies _use **Democratic**, _Oligarchy _and _Dictatorship _use **Oligarchic**, and _Imperial _uses **None**)
+* Mods that add new authorities. Governments require specific authorities. New authorities added by other mods will not trigger this mod's governments. Personalities will continue working properly, as those only depend on Election Type (For reference: _Democracies_ use **Democratic**, _Oligarchy_ and _Dictatorship_ use **Oligarchic**, and _Imperial_ uses **None**)
 
 # Tested Mods
 ## Fully Compatible
