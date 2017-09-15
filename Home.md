@@ -2,7 +2,7 @@
 This mod expands the flavor of Stellaris governments by adding new government flavors and personalities to match.
 The personalities don't demand the exact government type to be selected, but similar circumstances are required for both, so they should tend to appear together.
 
-Each government type also has unique diplomatic responses, and shares the generic diplomatic responses.
+Each personality has unique diplomatic responses, and shares the generic diplomatic responses.
 
 Personalities don't depend on authority, only on election type. Mods adding or changing authorities should still work correctly.
 
