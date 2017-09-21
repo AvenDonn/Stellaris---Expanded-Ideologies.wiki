@@ -11,12 +11,12 @@ If you're looking for mods that modify gameplay, try [Ethics, Civics and Traditi
 
 ## Governments added:
 
-### Anarcho Capitalism
+### Anarcho-Capitalism
 	Authority:		Democratic
-	Required Ethics:	Egalitarian, Materialist, Pacifist/Fanatic Pacifist
+	Required Ethics:	Egalitarian, Pacifist/Fanatic Pacifist
 	Required Civics:	Beacon of Liberty
-	Forbidden Ethics: 	Fanatic Egalitarian, Fanatic Materialist
-	Forbidden Civics: 	Police State, Cutthroat Politics, Mining Guilds, Shadow Council	
+	Forbidden Ethics: 	Fanatic Egalitarian, Fanatic Materialist, Spiritualist, Fanatic Spiritualist
+	Forbidden Civics: 	Police State, Cutthroat Politics, Mining Guilds, Shadow Council, Corvée System
 	
 This government is a loose collection of voluntary contractual obligations with everything being held in private ownership.
 
@@ -78,7 +78,7 @@ This government is a totalitarian fascist dictatorship, focused on its military 
 	Required Ethics:			Pacifist/Fanatic Pacifist, Egalitarian
 	Required Civics:			Beacon of Liberty
 	Forbidden Ethics:			Militarist/Fanatic Militarist, Xenophobe/Fanatic Xenophobe, Fanatic Egalitarian, Fanatic Materialist
-	Forbidden Civics:			Police State, Cutthroat Politics, Mining Guilds, Shadow Council
+	Forbidden Civics:			Police State, Cutthroat Politics, Mining Guilds, Shadow Council, Corvée System
 	
 	Behavior:
 		Aggressiveness:			0.5
