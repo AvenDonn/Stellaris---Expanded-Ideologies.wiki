@@ -23,7 +23,7 @@ This government is a loose collection of voluntary contractual obligations with 
 
 ### Corporatocracy
 	Authority:		Oligarchic
-	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist,
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist
 	Required Civics:	Mining Guilds
 	Forbidden Ethics: 	None
 	Forbidden Civics: 	Beacon of Liberty, Slaver Guilds, Aristocratic Elite, Corporate Dominion, Citizen Service
