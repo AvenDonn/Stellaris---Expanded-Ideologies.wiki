@@ -43,7 +43,7 @@ This government is an extensive welfare state with equal access to necessities p
 
 ### Communist Dictatorship
 	Authority:		Oligarchic
-	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist, 
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist 
 	Required Civics:	Police State
 	Forbidden Ethics: 	Materialist/Fanatic Materialist
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
@@ -53,7 +53,7 @@ This government is a totalitarian communist regime, with one ruling party, exten
 
 ### Nationalistic Expansionists
 	Authority:		Oligarchic
-	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist, 
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist 
 	Required Civics:	Police State
 	Forbidden Ethics: 	Materialist/Fanatic Materialist
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
@@ -63,12 +63,30 @@ This government is a totalitarian fascist regime, with one ruling party, extensi
 
 ### Fascist Dictatorship
 	Authority:		Dictatorial
-	Required Ethics:	Authoritarian/Fanatic Authorization, Materialist/Fanatic Materialist, 
+	Required Ethics:	Authoritarian/Fanatic Authorization, Materialist/Fanatic Materialist  
 	Required Civics:	Police State
 	Forbidden Ethics: 	Materialist/Fanatic Materialist
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
 	
 This government is a totalitarian fascist dictatorship, focused on its military strength and societal order.
+
+### Crusader Kingdoms
+	Authority:		Imperial
+	Required Ethics:	Fanatic Authorization, Spiritualist/Fanatic Spiritualist 
+	Required Civics:	Feudal Society
+	Forbidden Ethics: 	Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist
+	Forbidden Civics: 	Efficient Bureaucracy, Philosopher King
+	
+This government is an imperial hierarchical monarchy of kings, dukes, counts, and barons. It is plagued with devious plots and religious struggles.
+
+### Holy Imperium
+	Authority:		Imperial
+	Required Ethics:	Spiritualist/Fanatic Spiritualist, Authoriation/Fanatic Authoriation, Xenophobe/Fanatic Xenophobe 
+	Required Civics:	Imperial Cult
+	Forbidden Ethics: 	Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist, Xenophile, Fanatic Xenophile
+	Forbidden Civics: 	Feudal Society
+	
+This government is ruled by a "God Emperor" with great zeal. It distrusts external influences and suffers not the xeno to live.
 
 ## Personalities added:
 
@@ -243,7 +261,7 @@ The Revolutionary Council sees to the perpetuation of the revolution. The worker
 
 ### Worker's Senate
 	Elections: 				Oligarchic
-	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation, 
+	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation 
 	Required Civics:			None
 	Forbidden Ethics:			None
 	Forbidden Civics:			None
@@ -285,7 +303,7 @@ The Worker's Senate is in charge of protecting the living space of its people. S
 
 ### Xenophobic Warmongers
 	Elections: 				Oligarchic
-	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation, 
+	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation 
 	Required Civics:			None
 	Forbidden Ethics:			None
 	Forbidden Civics:			None
@@ -323,3 +341,85 @@ The Worker's Senate is in charge of protecting the living space of its people. S
 		Multi-Species:			No
 		
 Xenophobic Warmongers care only for themselves and view others as hurdles to overcome to achieve their own greatness.
+
+### Religious Crusaders
+	Elections: 				None
+	Required Ethics:			Spiritualist/Fanatic Spiritualist, Authoriation/Fanatic Authoriation, Xenophobe/Fanatic Xenophobe
+	Required Civics:			None
+	Forbidden Ethics:			Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist
+	Forbidden Civics:			None
+	
+	Behavior:
+		Aggressiveness:			1.2
+		Trade Willingness:		0.7
+		Bravery:			0.9	
+		Millitary Spending:		1.3
+		Colony Spending: 		0.5
+		Federation Acceptance:		0
+		NAP Acceptance:			0
+		Defensive Pact Acceptance:	0
+		Migration Pact Acceptance:	0 
+		Weapon Preference:		Kinetic
+		Armor Ratio:			0.6
+		Shields Ratio:			0.4
+
+		Threat Modifier:		0.75
+		Threat Modifier (Others): 	1
+		Friction Modifier:		1.25
+	
+		Conqueror:			No
+		Subjugator:			Yes
+		Liberator:			No
+		Opportunist:			Yes
+		Slaver:				Yes
+		Uplifter:			No
+		Purger:				No
+		Infiltrator:			Yes
+		Dominator:			Yes
+		Robot Exploiter:		No
+		Robot Liberator:		No	
+		Propagator:			No
+		Multi-Species:			No
+		
+Religious Crusaders seek to manifest their destiny as the lords of the galaxy. Whether by conquest or subjugation, they will march on the galaxy.
+
+### Proud Xenophobes
+	Elections: 				None
+	Required Ethics:			Spiritualist/Fanatic Spiritualist, Fanatic Authoriation 
+	Required Civics:			None
+	Forbidden Ethics:			Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist, Xenophile, Fanatic Xenophile
+	Forbidden Civics:			None
+	
+	Behavior:
+		Aggressiveness:			1.2
+		Trade Willingness:		0.25
+		Bravery:			1.0	
+		Millitary Spending:		2
+		Colony Spending: 		0.5
+		Federation Acceptance:		-50
+		NAP Acceptance:			-50
+		Defensive Pact Acceptance:	-25
+		Migration Pact Acceptance:	-100 
+		Weapon Preference:		Energy
+		Armor Ratio:			0.8
+		Shields Ratio:			0.2
+
+		Threat Modifier:		0.75
+		Threat Modifier (Others): 	0.5
+		Friction Modifier:		3
+	
+		Conqueror:			Yes
+		Subjugator:			Yes
+		Liberator:			No
+		Opportunist:			Yes
+		Slaver:				Yes
+		Uplifter:			No
+		Purger:				Yes
+		Infiltrator:			Yes
+		Dominator:			Yes
+		Robot Exploiter:		Yes
+		Robot Liberator:		No	
+		Propagator:			No
+		Multi-Species:			No
+		
+Proud Xenophobes are distrustful, hateful, and of course, proud. More importantly, they do not suffer the xeno to live in their empire.
