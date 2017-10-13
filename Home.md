@@ -218,7 +218,7 @@ The Welfare State is concerned primarily with providing equal access to basic ne
 
 
 ### Revolutionary Council
-	Elections: 				Oligarchic
+	Elections: 				Oligarchic or Dictatorial
 	Required Ethics:			Materialist/Fanatic Materialist, Authoritarian/Fanatic Authoritarian
 	Required Civics:			Police State
 	Forbidden Ethics:			Pacifist/Fanatic Pacifist, Spiritualist/Fanatic Spiritualist, Egalitarian
