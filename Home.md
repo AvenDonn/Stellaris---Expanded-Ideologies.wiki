@@ -81,7 +81,7 @@ This government is an imperial hierarchical monarchy of kings, dukes, counts, an
 
 ### Holy Imperium
 	Authority:		Imperial
-	Required Ethics:	Spiritualist/Fanatic Spiritualist, Authoriation/Fanatic Authoriation, Xenophobe/Fanatic Xenophobe 
+	Required Ethics:	Spiritualist/Fanatic Spiritualist, Authoritarian/Fanatic Authoritarian, Xenophobe/Fanatic Xenophobe 
 	Required Civics:	Imperial Cult
 	Forbidden Ethics: 	Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist, Xenophile, Fanatic Xenophile
 	Forbidden Civics: 	Feudal Society
@@ -219,7 +219,7 @@ The Welfare State is concerned primarily with providing equal access to basic ne
 
 ### Revolutionary Council
 	Elections: 				Oligarchic
-	Required Ethics:			Materialist/Fanatic Materialist, Authoritarian/Fanatic Authoriation
+	Required Ethics:			Materialist/Fanatic Materialist, Authoritarian/Fanatic Authoritarian
 	Required Civics:			Police State
 	Forbidden Ethics:			Pacifist/Fanatic Pacifist, Spiritualist/Fanatic Spiritualist, Egalitarian
 	Forbidden Civics:			Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
@@ -261,7 +261,7 @@ The Revolutionary Council sees to the perpetuation of the revolution. The worker
 
 ### Worker's Senate
 	Elections: 				Oligarchic
-	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation 
+	Required Ethics:			Militarist/Fanatic Militarist, Authoritarian/Fanatic Authoritarian
 	Required Civics:			None
 	Forbidden Ethics:			None
 	Forbidden Civics:			None
@@ -303,7 +303,7 @@ The Worker's Senate is in charge of protecting the living space of its people. S
 
 ### Xenophobic Warmongers
 	Elections: 				Oligarchic
-	Required Ethics:			Militarist/Fanatic Militarist, Authoriation/Fanatic Authoriation 
+	Required Ethics:			Militarist/Fanatic Militarist, Authoritarian/Fanatic Authoritarian
 	Required Civics:			None
 	Forbidden Ethics:			None
 	Forbidden Civics:			None
@@ -344,7 +344,7 @@ Xenophobic Warmongers care only for themselves and view others as hurdles to ove
 
 ### Religious Crusaders
 	Elections: 				None
-	Required Ethics:			Spiritualist/Fanatic Spiritualist, Authoriation/Fanatic Authoriation, Xenophobe/Fanatic Xenophobe
+	Required Ethics:			Spiritualist/Fanatic Spiritualist, Authoritarian/Fanatic Authoritarian, Xenophobe/Fanatic Xenophobe
 	Required Civics:			None
 	Forbidden Ethics:			Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist
 	Forbidden Civics:			None
@@ -385,7 +385,7 @@ Religious Crusaders seek to manifest their destiny as the lords of the galaxy. W
 
 ### Proud Xenophobes
 	Elections: 				None
-	Required Ethics:			Spiritualist/Fanatic Spiritualist, Fanatic Authoriation 
+	Required Ethics:			Spiritualist/Fanatic Spiritualist, Fanatic Authoritarian
 	Required Civics:			None
 	Forbidden Ethics:			Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist, Xenophile, Fanatic Xenophile
 	Forbidden Civics:			None
