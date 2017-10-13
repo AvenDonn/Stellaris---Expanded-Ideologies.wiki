@@ -63,7 +63,7 @@ This government is a totalitarian fascist regime, with one ruling party, extensi
 
 ### Fascist Dictatorship
 	Authority:		Dictatorial
-	Required Ethics:	Authoritarian/Fanatic Authorization, Materialist/Fanatic Materialist  
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist  
 	Required Civics:	Police State
 	Forbidden Ethics: 	Materialist/Fanatic Materialist
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
@@ -72,7 +72,7 @@ This government is a totalitarian fascist dictatorship, focused on its military 
 
 ### Crusader Kingdoms
 	Authority:		Imperial
-	Required Ethics:	Fanatic Authorization, Spiritualist/Fanatic Spiritualist 
+	Required Ethics:	Fanatic Authoritarian, Spiritualist/Fanatic Spiritualist 
 	Required Civics:	Feudal Society
 	Forbidden Ethics: 	Egalitarian, Fanatic Egalitarian, Materialist, Fanatic Materialist, Pacifist, Fanatic Pacifist
 	Forbidden Civics: 	Efficient Bureaucracy, Philosopher King
