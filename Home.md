@@ -125,7 +125,7 @@ This government is ruled by a "God Emperor" with great zeal. It distrusts extern
 		Purger:				No
 		Infiltrator:			No
 		Dominator:			No
-		Robot Exploiter:		Yes
+		Robot Exploiter:		No
 		Robot Liberator:		Yes
 		Propagator:			Yes
 		Multi-Species:			Yes
@@ -209,7 +209,7 @@ Profiteers are profit oriented, and have no qualms about using violent conquest 
 		Purger:				No
 		Infiltrator:			No
 		Dominator:			No
-		Robot Exploiter:		Yes
+		Robot Exploiter:		No
 		Robot Liberator:		Yes
 		Propagator:			Yes
 		Multi-Species:			Yes
