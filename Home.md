@@ -35,7 +35,7 @@ This government has strong corporate lobbies dictating the laws and decisions of
 	Authority:		Democratic
 	Required Ethics:	Pacifist/Fanatic Pacifist, Fanatic Egalitarian
 	Required Civics:	Beacon of Liberty, Idealistic Foundation
-	Forbidden Ethics: 	Spiritualist/Fanatic Spiritualist, Egalitarian, Authoritarian/Fanatic Authoritarian
+	Forbidden Ethics: 	Spiritualist, Fanatic Spiritualist, Egalitarian, Authoritarian, Fanatic Authoritarian
 	Forbidden Civics: 	Meritocracy, Technocracy
 	
 This government is an extensive welfare state with equal access to necessities paid for by taxation.
@@ -45,7 +45,7 @@ This government is an extensive welfare state with equal access to necessities p
 	Authority:		Oligarchic
 	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist 
 	Required Civics:	Police State
-	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Forbidden Ethics: 	Spiritualist, Fanatic Spiritualist, Egalitarian
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
 	
 This government is a totalitarian communist regime, with one ruling party, extensive state surveillance, and central planning of the economy.
@@ -53,9 +53,9 @@ This government is a totalitarian communist regime, with one ruling party, exten
 
 ### Nationalistic Expansionists
 	Authority:		Oligarchic
-	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist 
-	Required Civics:	Police State
-	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Xenophobe/Fanatic Xenophobe, Militarist/Fanatic Militarist
+	Required Civics:	Nationalistic Zeal
+	Forbidden Ethics: 	Spiritualist, Fanatic Spiritualist, Egalitarian, Fanatic Egalitarian
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
 	
 This government is a totalitarian fascist regime, with one ruling party, extensive nationalistic zeal, and institutionalized xenophobia.	
@@ -63,9 +63,9 @@ This government is a totalitarian fascist regime, with one ruling party, extensi
 
 ### Fascist Dictatorship
 	Authority:		Dictatorial
-	Required Ethics:	Authoritarian/Fanatic Authoritarian, Materialist/Fanatic Materialist  
-	Required Civics:	Police State
-	Forbidden Ethics: 	Materialist/Fanatic Materialist
+	Required Ethics:	Authoritarian/Fanatic Authoritarian, Xenophobe/Fanatic Xenophobe, Militarist/Fanatic Militarist  
+	Required Civics:	Nationalistic Zeal
+	Forbidden Ethics: 	Spiritualist, Fanatic Spiritualist, Egalitarian, Fanatic Egalitarian
 	Forbidden Civics: 	Slaver Guilds, Mining Guilds, Corporate Dominion, Aristocratic Elite
 	
 This government is a totalitarian fascist dictatorship, focused on its military strength and societal order.
