@@ -115,6 +115,7 @@ This government is ruled by a "God Emperor" with great zeal. It distrusts extern
 		Threat Modifier:		2
 		Threat Modifier (Others): 	1
 		Friction Modifier:		0.1
+		Claims Modifier:		3 (Don't tread on me)
 	
 		Conqueror:			No
 		Subjugator:			No
@@ -157,6 +158,7 @@ Peaceful Libertarians care deeply about personal freedoms and liberty. They are 
 		Threat Modifier:		1
 		Threat Modifier (Others): 	0.75
 		Friction Modifier:		0.5
+		Claims Modifier:		1.5
 	
 		Conqueror:			Yes
 		Subjugator:			Yes
@@ -199,6 +201,7 @@ Profiteers are profit oriented, and have no qualms about using violent conquest 
 		Threat Modifier:		0.75
 		Threat Modifier (Others): 	1
 		Friction Modifier:		0.5
+		Claims Modifier:		1
 	
 		Conqueror:			No
 		Subjugator:			No
@@ -241,6 +244,7 @@ The Welfare State is concerned primarily with providing equal access to basic ne
 		Threat Modifier:		0.75
 		Threat Modifier (Others): 	0.75
 		Friction Modifier:		2
+		Claims Modifier:		2
 	
 		Conqueror:			Yes
 		Subjugator:			Yes
@@ -283,6 +287,7 @@ The Revolutionary Council sees to the perpetuation of the revolution. The worker
 		Threat Modifier:		1
 		Threat Modifier (Others): 	0.75
 		Friction Modifier:		2
+		Claims Modifier:		4
 	
 		Conqueror:			Yes
 		Subjugator:			Yes
@@ -325,6 +330,7 @@ The Worker's Senate is in charge of protecting the living space of its people. S
 		Threat Modifier:		1
 		Threat Modifier (Others): 	0.75
 		Friction Modifier:		3
+		Claims Modifier:		3
 	
 		Conqueror:			Yes
 		Subjugator:			Yes
@@ -366,6 +372,7 @@ Xenophobic Warmongers care only for themselves and view others as hurdles to ove
 		Threat Modifier:		0.75
 		Threat Modifier (Others): 	1
 		Friction Modifier:		1.25
+		Claims Modifier:		2
 	
 		Conqueror:			No
 		Subjugator:			Yes
@@ -407,6 +414,7 @@ Religious Crusaders seek to manifest their destiny as the lords of the galaxy. W
 		Threat Modifier:		0.75
 		Threat Modifier (Others): 	0.5
 		Friction Modifier:		3
+		Claims Modifier:		1
 	
 		Conqueror:			Yes
 		Subjugator:			Yes
