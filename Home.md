@@ -1,3 +1,6 @@
+# Relevant for mod version: Stellaris 2.1
+## Wiki will be updated for Stellaris 2.2 and Megacorp changes in the coming days. Please see the Workshop Page's Change Notes for more information
+
 # Stellaris - Expanded Ideologies
 This mod expands the flavor of Stellaris governments by adding new government flavors and personalities to match.
 The personalities don't demand the exact government type to be selected, but similar circumstances are required for both, so they should tend to appear together.
