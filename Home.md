@@ -17,6 +17,7 @@ If you're looking for mods that modify gameplay, try [Ethics, Civics and Traditi
 	Authority:		Democratic / MegaCorp
 	Required Ethics:	Egalitarian, Pacifist/Fanatic Pacifist
 	Required Civics:	Beacon of Liberty / Free Traders
+	Note: 			For owners of "MegaCorp", Capitalist Anarchy is a MegaCorp type. The normal non-MegaCorp government is disabled.
 	
 This society is comprised of many private entitites of various sizes interacting voluntarily with each other in an environment with no single centralized regulatory or governing body.  
 
