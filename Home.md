@@ -11,7 +11,7 @@ Personalities don't depend on authority, only on election type. Mods adding or c
 This mod doesn't add any gameplay or mechanics. This is purely a flavor mod that "does nothing".
 If you're looking for mods that modify gameplay, try [Ethics, Civics and Traditions Rebuild](http://steamcommunity.com/sharedfiles/filedetails/?id=1100284147) by [petruxa ](http://steamcommunity.com/profiles/76561198053407812). It covers pretty much all the governments and personalities added by Expanded Ideologies, while also changing how they play. 
 
-Keep in mind that governments and personalities can be made incompatible with certain civics. For example, you can't have an anarchy with a police state. 
+Keep in mind that governments and personalities can be incompatible with certain civics. For example, an anarchy cannot have a police state. A welfare state cannot be a meritocracy. etc.
 
 ## Governments added:
 
