@@ -1,4 +1,4 @@
-# Relevant for mod version: Stellaris 2.2
+# Relevant for mod version: Stellaris 2.3.*
 
 # Stellaris - Expanded Ideologies
 This mod expands the flavor of Stellaris governments by adding new government flavors and personalities to match.
